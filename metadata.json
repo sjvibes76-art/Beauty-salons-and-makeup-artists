@@ -1,0 +1,8 @@
+{
+  "name": "Aurora Beauty Studio — Hair, Bridal Makeup, Nails & Skincare",
+  "description": "Full-service boutique beauty salon and bridal makeup studio in Austin, TX. Book hair color, dimensional balayage, gel manicures, facials, lashes, and on-location bridal beauty.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

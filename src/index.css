@@ -1,0 +1,92 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Bodoni Moda", Georgia, serif;
+  --font-sans: "Jost", system-ui, -apple-system, sans-serif;
+  --font-script: "Allura", cursive;
+
+  --color-espresso: #2B1B17;
+  --color-espresso-dark: #1A100D;
+  --color-cream: #FBF4EE;
+  --color-sand: #F1E4D8;
+  --color-orchid: #C2185B;
+  --color-orchid-dark: #A0144A;
+  --color-lilac: #E8DDF5;
+  --color-champagne: #EFD9C3;
+  --color-cocoa: #2F2421;
+  --color-taupe: #7C6D68;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #FBF4EE;
+    color: #2F2421;
+    font-family: "Jost", system-ui, -apple-system, sans-serif;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: "Bodoni Moda", Georgia, serif;
+    text-wrap: balance;
+  }
+
+  :focus-visible {
+    outline: 2px solid #C2185B;
+    outline-offset: 2px;
+  }
+}
+
+.font-script {
+  font-family: "Allura", cursive;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Arch & oval editorial masks */
+.mask-arch {
+  border-radius: 9999px 9999px 14px 14px;
+}
+
+.mask-oval {
+  border-radius: 50%;
+}
+
+/* Subtle editorial fade-in on mount/reveal */
+@keyframes fadeUpSoft {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-up {
+  animation: fadeUpSoft 0.55s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Print support for Bridal Beauty Timeline Checklist */
+@media print {
+  header, footer, .no-print {
+    display: none !important;
+  }
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+  }
+}
